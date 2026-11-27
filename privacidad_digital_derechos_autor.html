@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ciudadanía digital | Privacidad y derechos de autor</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--violet:#7555d9;--teal:#13a89e;--ink:#1e293b;--muted:#5d6b82;--pale:#eef4ff;--white:#fff;--gold:#f5b942}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.6}
+header{background:linear-gradient(120deg,#14213d,#284f9c 55%,#7654d7);color:white;padding:64px 20px 50px;text-align:center;position:relative;overflow:hidden}
+header:before,header:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:320px;height:320px;top:-130px;left:-80px}header:after{width:240px;height:240px;top:auto;left:auto;bottom:-120px;right:-50px}
+.kicker{letter-spacing:2px;text-transform:uppercase;font-size:.8rem;font-weight:800;color:#c8d8ff}.hero h1{font-size:clamp(2.2rem,6vw,4.4rem);line-height:1.06;margin:15px auto;max-width:900px}.hero p{max-width:760px;margin:18px auto;color:#e5edff;font-size:1.08rem}.hero-badges{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:26px}.hero-badges span{border:1px solid #ffffff55;background:#ffffff12;padding:8px 14px;border-radius:999px;font-size:.9rem}
+nav{position:sticky;top:0;background:#fff;z-index:5;box-shadow:0 3px 14px #15294c12;display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:12px}nav a{color:#334155;text-decoration:none;font-weight:700;font-size:.9rem;padding:9px 13px;border-radius:30px}nav a:hover{background:#eaf0ff;color:#1d4ed8}
+main{max-width:1100px;margin:auto;padding:28px 20px 70px}.intro{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;align-items:center;margin:20px 0 44px}.intro-card,.panel{background:white;border:1px solid #e7edf5;border-radius:22px;padding:25px;box-shadow:0 10px 30px #14213d08}.intro-card h2{margin:0 0 10px;color:var(--navy)}.intro-graphic{min-height:220px;background:linear-gradient(135deg,#e6f0ff,#f2eaff);border-radius:22px;display:grid;place-items:center;padding:20px}.graphic{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}.bubble{width:100px;height:100px;border-radius:26px;background:#fff;display:grid;place-items:center;font-size:2.6rem;box-shadow:0 8px 20px #253b6615}.bubble:nth-child(2){transform:translateY(-15px)}.bubble:nth-child(3){transform:translateY(12px)}
+section{margin:45px 0;scroll-margin-top:85px}.section-head{display:flex;gap:16px;align-items:center;margin-bottom:20px}.section-icon{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:1.8rem;background:#e7efff}.section-head h2{margin:0;font-size:2rem;color:var(--navy)}.section-head p{margin:3px 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid #e7edf5;border-radius:18px;padding:20px;box-shadow:0 8px 24px #13244708}.card h3{margin:8px 0;color:var(--navy)}.card p{margin:0;color:#526176}.bigicon{font-size:2.1rem}.tag{display:inline-block;background:#edf3ff;color:#244f9f;padding:4px 10px;border-radius:20px;font-size:.78rem;font-weight:800;margin-bottom:8px}.infographic{background:linear-gradient(135deg,#edf4ff,#f3edff);border-radius:24px;padding:24px;margin:22px 0}.infographic h3{text-align:center;color:#1e3a70;margin:0 0 20px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{text-align:center;background:white;padding:16px 12px;border-radius:16px;position:relative}.step .num{width:34px;height:34px;border-radius:50%;background:#2563eb;color:white;font-weight:800;display:grid;place-items:center;margin:0 auto 8px}.step .emoji{font-size:1.8rem}.step b{display:block;color:#243b67}.step small{color:#64748b}
+.timeline{position:relative;margin:25px 0;padding:10px 0}.timeline:before{content:"";position:absolute;left:24px;top:0;bottom:0;width:4px;background:linear-gradient(#2d72ee,#8055d6);border-radius:4px}.timeline-item{position:relative;margin:0 0 18px;padding:0 0 0 65px}.timeline-dot{position:absolute;left:13px;top:9px;width:26px;height:26px;border:5px solid #fff;background:#4778e7;border-radius:50%;box-shadow:0 0 0 2px #4778e7}.timeline-content{background:#fff;border:1px solid #e5ebf4;border-radius:16px;padding:17px 20px}.timeline-content h3{margin:0 0 5px;color:var(--navy)}.timeline-content p{margin:0;color:#58677d}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.callout{border-left:5px solid var(--teal);background:#e8fbf8;padding:16px 18px;border-radius:12px;margin-top:16px}.warning{border-left-color:#f0b429;background:#fff8e6}.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.check{padding:13px;border-radius:12px;background:#f7f9fc;border:1px solid #e9eef5}.check b{color:#1f4d90}.license{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #e6edf6;border-radius:14px;padding:14px;margin:10px 0}.license-icon{font-size:1.5rem;width:45px;text-align:center}.license p{margin:0;color:#536177}.footer{background:#14213d;color:#e5edff;padding:30px 20px;text-align:center}.footer a{color:#a9c8ff}.footer p{max-width:900px;margin:10px auto}.small{font-size:.9rem;color:var(--muted)}.sources{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:15px}.sources a{display:inline-block;background:#ffffff14;border:1px solid #ffffff30;padding:10px 14px;border-radius:12px;text-decoration:none;color:#dbe8ff}
+@media(max-width:760px){.intro,.two-col{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.section-head h2{font-size:1.55rem}nav{justify-content:flex-start}.hero h1{font-size:2.5rem}}
+@media(max-width:480px){.grid,.checklist{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.card,.intro-card{padding:18px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="kicker">Guía de ciudadanía digital</div>
+ <h1>Tu vida digital,<br>tus derechos</h1>
+ <p>Aprende a cuidar tus datos personales y a respetar las creaciones de otras personas. Dos temas esenciales para navegar, estudiar y compartir con responsabilidad.</p>
+ <div class="hero-badges"><span>🔐 Privacidad digital</span><span>© Derechos de autor</span><span>📚 Educación digital</span></div>
+</header>
+<nav aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#privacidad">Privacidad digital</a><a href="#linea-privacidad">Línea de tiempo</a><a href="#autor">Derechos de autor</a><a href="#linea-autor">Línea de tiempo</a><a href="#buenas-practicas">Buenas prácticas</a></nav>
+<main>
+<section id="inicio" class="intro">
+ <div class="intro-card"><h2>¿Por qué hablar de estos temas?</h2><p>Internet nos permite aprender, comunicarnos y crear. También implica responsabilidades: proteger nuestra información, pensar antes de publicar y reconocer el trabajo creativo de otras personas. La ciudadanía digital consiste en participar en línea de manera segura, respetuosa y consciente.</p></div>
+ <div class="intro-graphic"><div class="graphic"><div class="bubble">🔐</div><div class="bubble">💻</div><div class="bubble">©️</div></div></div>
+</section>
+<section id="privacidad">
+ <div class="section-head"><div class="section-icon">🔐</div><div><h2>1. Privacidad digital</h2><p>Control y protección de la información que compartimos en internet.</p></div></div>
+ <div class="panel"><p><b>La privacidad digital</b> es la capacidad de proteger nuestros datos personales y decidir, en la medida de lo posible, cómo se recopilan, utilizan y comparten en sitios web, aplicaciones y redes sociales.</p></div>
+ <div class="grid" style="margin-top:18px">
+  <article class="card"><div class="bigicon">🛡️</div><h3>¿Por qué es importante?</h3><p>Ayuda a mantener nuestra seguridad, cuidar la identidad, evitar usos no autorizados de los datos y conservar el control sobre la información personal.</p></article>
+  <article class="card"><div class="bigicon">⚠️</div><h3>Riesgos frecuentes</h3><p>Phishing, suplantación de identidad, ciberacoso, fraudes, rastreo excesivo y exposición de información sensible.</p></article>
+  <article class="card"><div class="bigicon">🌱</div><h3>Beneficios de cuidarla</h3><p>Más seguridad y confianza, menos exposición a estafas y una participación en internet más consciente.</p></article>
+ </div>
+ <div class="infographic"><h3>Infografía · La huella digital y tu protección</h3><div class="steps">
+  <div class="step"><div class="num">1</div><div class="emoji">📲</div><b>Compartimos</b><small>Publicaciones, fotos y datos.</small></div>
+  <div class="step"><div class="num">2</div><div class="emoji">🧩</div><b>Se recopilan</b><small>Plataformas pueden reunir información.</small></div>
+  <div class="step"><div class="num">3</div><div class="emoji">👁️</div><b>Se crea una huella</b><small>Lo digital puede permanecer o circular.</small></div>
+  <div class="step"><div class="num">4</div><div class="emoji">🔒</div><b>La protegemos</b><small>Revisamos, limitamos y cuidamos.</small></div>
+ </div></div>
+</section>
+<section id="linea-privacidad">
+ <div class="section-head"><div class="section-icon">🧭</div><div><h2>Línea de tiempo · Cuida tu privacidad</h2><p>Una secuencia práctica para protegerte antes, durante y después de conectarte.</p></div></div>
+ <div class="timeline">
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>Antes de entrar · Configura</h3><p>Usa contraseñas fuertes y únicas, activa la autenticación en dos pasos y revisa permisos de las aplicaciones.</p></div></div>
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>Al navegar · Verifica</h3><p>Comprueba direcciones web, evita enlaces sospechosos y desconfía de mensajes que exigen datos o pagos urgentes.</p></div></div>
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>Al publicar · Piensa</h3><p>Limita datos personales, ubicación, fotos privadas y detalles que puedan identificarte o poner en riesgo a otras personas.</p></div></div>
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>Después · Revisa</h3><p>Actualiza dispositivos, revisa sesiones abiertas y permisos, y ajusta la privacidad de tus cuentas periódicamente.</p></div></div>
+ </div>
+ <div class="callout warning"><b>Recuerda:</b> una publicación puede copiarse, guardarse o compartirse fuera de tu control. Antes de subir algo, piensa si estarías cómoda/o con que otras personas lo vieran.</div>
+</section>
+<section id="autor">
+ <div class="section-head"><div class="section-icon">©️</div><div><h2>2. Derechos de autor</h2><p>Reconocer y respetar el trabajo de quienes crean obras.</p></div></div>
+ <div class="panel"><p>Los <b>derechos de autor</b> protegen las obras originales —por ejemplo, textos, fotografías, ilustraciones, música, videos y trabajos académicos— y reconocen a sus creadores. Respetarlos significa dar crédito, revisar las condiciones de uso y pedir autorización cuando corresponda.</p></div>
+ <div class="grid" style="margin-top:18px">
+  <article class="card"><div class="bigicon">✍️</div><h3>Autoría</h3><p>Identifica y reconoce a la persona que creó la obra. Atribuir correctamente evita presentar el trabajo de otra persona como propio.</p></article>
+  <article class="card"><div class="bigicon">💬</div><h3>Derechos morales</h3><p>Protegen el vínculo del creador con su obra y su reconocimiento como autor.</p></article>
+  <article class="card"><div class="bigicon">📦</div><h3>Derechos de explotación</h3><p>Regulan usos como reproducir, distribuir, comunicar o transformar una obra, según la normativa y autorizaciones aplicables.</p></article>
+ </div>
+ <div class="infographic"><h3>Infografía · Antes de usar una obra ajena</h3><div class="steps">
+  <div class="step"><div class="num">1</div><div class="emoji">🔎</div><b>Encuentra</b><small>Identifica autor y fuente.</small></div>
+  <div class="step"><div class="num">2</div><div class="emoji">📜</div><b>Revisa</b><small>Comprueba licencia y condiciones.</small></div>
+  <div class="step"><div class="num">3</div><div class="emoji">✏️</div><b>Atribuye</b><small>Incluye crédito y cita.</small></div>
+  <div class="step"><div class="num">4</div><div class="emoji">🤝</div><b>Respeta</b><small>Pide permiso si hace falta.</small></div>
+ </div></div>
+ <h3>Licencias Creative Commons: algunas condiciones</h3>
+ <div class="license"><div class="license-icon">👤</div><div><b>BY · Atribución</b><p>Reconocer al autor o autora.</p></div></div>
+ <div class="license"><div class="license-icon">🚫💰</div><div><b>NC · No comercial</b><p>No utilizar con fines comerciales, según la licencia.</p></div></div>
+ <div class="license"><div class="license-icon">🧱</div><div><b>ND · Sin obras derivadas</b><p>No distribuir modificaciones de la obra bajo esa condición.</p></div></div>
+ <div class="license"><div class="license-icon">🔁</div><div><b>SA · Compartir igual</b><p>Compartir adaptaciones bajo condiciones compatibles o iguales.</p></div></div>
+ <p class="small">Las licencias pueden combinar estas condiciones. Siempre verifica la licencia exacta y sus términos antes de reutilizar el material.</p>
+</section>
+<section id="linea-autor">
+ <div class="section-head"><div class="section-icon">🗂️</div><div><h2>Línea de tiempo · Uso responsable de contenidos</h2><p>Pasos que puedes seguir al preparar un trabajo, presentación o publicación.</p></div></div>
+ <div class="timeline">
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>1. Investiga</h3><p>Busca información y materiales en fuentes confiables; registra dónde encontraste cada recurso.</p></div></div>
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>2. Identifica la obra</h3><p>Ubica nombre del autor, título, fecha y procedencia cuando estén disponibles.</p></div></div>
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>3. Revisa las condiciones</h3><p>Comprueba si está permitida la copia, adaptación, distribución o uso comercial; solicita autorización si se requiere.</p></div></div>
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>4. Cita y atribuye</h3><p>Incluye una referencia o crédito visible. Si parafraseas, expresa la idea con tus palabras y cita la fuente.</p></div></div>
+  <div class="timeline-item"><div class="timeline-dot"></div><div class="timeline-content"><h3>5. Publica con respeto</h3><p>Revisa que tus materiales no vulneren derechos y que las citas, imágenes y recursos estén usados de forma adecuada.</p></div></div>
+ </div>
+ <div class="callout"><b>¿Qué es el plagio?</b> Presentar ideas, palabras o trabajos de otra persona como si fueran propios, sin reconocer adecuadamente la fuente. Citar ayuda a evitarlo y fortalece la calidad académica.</div>
+</section>
+<section id="buenas-practicas">
+ <div class="section-head"><div class="section-icon">🌟</div><div><h2>Buenas prácticas de ciudadanía digital</h2><p>Pequeñas acciones que marcan la diferencia.</p></div></div>
+ <div class="checklist">
+  <div class="check">🔐 <b>Protege tus cuentas:</b> contraseñas únicas y autenticación en dos pasos.</div>
+  <div class="check">🧠 <b>Piensa antes de publicar:</b> cuida tus datos y los de otras personas.</div>
+  <div class="check">🔍 <b>Verifica:</b> revisa enlaces, mensajes y la confiabilidad de la información.</div>
+  <div class="check">📷 <b>Respeta las imágenes:</b> no reutilices fotografías sin comprobar permisos.</div>
+  <div class="check">📝 <b>Cita las fuentes:</b> reconoce ideas, textos y recursos que consultes.</div>
+  <div class="check">🤝 <b>Actúa con respeto:</b> no difundas contenido privado, humillante o engañoso.</div>
+ </div>
+</section>
+<section>
+ <div class="panel" style="text-align:center;background:linear-gradient(135deg,#edf4ff,#f3edff)"><h2 style="color:#243f78">Ser responsable en internet también es cuidar a los demás</h2><p>La privacidad nos protege; los derechos de autor reconocen la creatividad. Ambas prácticas contribuyen a una comunidad digital más segura, ética y respetuosa.</p></div>
+</section>
+</main>
+<footer class="footer">
+ <h2>Fuentes de consulta</h2><p>Contenido educativo elaborado a partir de las dos lecturas compartidas, con resúmenes y recomendaciones generales. Consulta las páginas originales para profundizar.</p>
+ <div class="sources"><a href="https://smowl.net/es/blog/privacidad-digital/" target="_blank" rel="noopener">SMOWL · Privacidad digital</a><a href="https://uned.libguides.com/propiedad_intelectual/derechos_de_autor" target="_blank" rel="noopener">UNED · Derechos de autor</a></div>
+ <p class="small" style="color:#bdcce6;margin-top:22px">Material informativo para fines educativos · Ciudadanía digital</p>
+</footer>
+</body>
+</html>
